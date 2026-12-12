@@ -3,156 +3,350 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101827">
-  <meta name="description" content="个人主页，分享我的简介、技能与项目。">
-  <title>我的个人主页</title>
+  <meta name="theme-color" content="#fff4d6">
+  <meta name="description" content="小小探险家的成长小宇宙">
+  <title>小小探险家的成长小宇宙</title>
   <style>
     :root {
-      color-scheme: dark;
-      --bg: #0b1220;
-      --panel: rgba(255,255,255,.07);
-      --line: rgba(255,255,255,.12);
-      --muted: #aab6ca;
-      --text: #f4f7fb;
-      --accent: #8bd5ff;
-      --accent2: #b7a4ff;
+      --cream: #fff9ec;
+      --paper: #fffdf8;
+      --ink: #3b3150;
+      --muted: #776d83;
+      --yellow: #ffd85e;
+      --orange: #ff9a62;
+      --pink: #ff8eac;
+      --blue: #82d8e8;
+      --green: #9bdc9a;
+      --purple: #b7a3ed;
+      --line: rgba(59,49,80,.11);
+      --shadow: 0 16px 40px rgba(104, 76, 96, .12);
     }
+
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
+
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-      color: var(--text);
+      color: var(--ink);
       background:
-        radial-gradient(ellipse at 15% 5%, rgba(87,130,255,.22), transparent 38rem),
-        radial-gradient(ellipse at 90% 25%, rgba(167,123,255,.16), transparent 34rem),
-        var(--bg);
+        radial-gradient(circle at 8% 8%, rgba(255,216,94,.42), transparent 16rem),
+        radial-gradient(circle at 93% 13%, rgba(130,216,232,.35), transparent 18rem),
+        var(--cream);
+      font-family: "Nunito", "PingFang SC", "Microsoft YaHei", sans-serif;
       line-height: 1.7;
     }
+
     a { color: inherit; text-decoration: none; }
-    .wrap { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
-    header { display:flex; align-items:center; justify-content:space-between; padding:24px 0; }
-    .brand { font-weight:800; letter-spacing:.04em; }
-    nav { display:flex; gap:24px; color:var(--muted); font-size:.94rem; }
-    nav a:hover, .text-link:hover { color:var(--accent); }
-    .hero { min-height: 570px; display:flex; flex-direction:column; justify-content:center; padding:72px 0 90px; }
-    .eyebrow { color:var(--accent); font-size:.82rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; }
-    h1 { max-width:800px; margin:18px 0; font-size:clamp(2.7rem, 7vw, 5.5rem); line-height:1.08; letter-spacing:-.055em; }
-    .gradient { background:linear-gradient(100deg,var(--accent),var(--accent2)); -webkit-background-clip:text; background-clip:text; color:transparent; }
-    .lead { max-width:620px; color:var(--muted); font-size:1.12rem; }
-    .actions { display:flex; flex-wrap:wrap; gap:14px; margin-top:28px; }
-    .btn { display:inline-flex; align-items:center; justify-content:center; padding:11px 19px; border-radius:999px; font-weight:700; border:1px solid var(--line); transition:transform .2s, background .2s; }
-    .btn:hover { transform:translateY(-2px); }
-    .primary { color:#08111f; background:linear-gradient(100deg,var(--accent),var(--accent2)); border:0; }
-    section { padding:58px 0; }
-    .section-head { margin-bottom:24px; }
-    .section-head h2 { margin:0; font-size:clamp(1.7rem,4vw,2.35rem); letter-spacing:-.03em; }
-    .section-head p { margin:7px 0 0; color:var(--muted); }
-    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
-    .card { padding:24px; border:1px solid var(--line); border-radius:20px; background:var(--panel); backdrop-filter:blur(12px); }
-    .card h3 { margin:0 0 8px; font-size:1.08rem; }
-    .card p { margin:0; color:var(--muted); font-size:.96rem; }
-    .icon { width:40px; height:40px; display:grid; place-items:center; border-radius:12px; margin-bottom:17px; background:rgba(139,213,255,.12); font-size:1.2rem; }
-    .about { display:grid; grid-template-columns:1.1fr .9fr; gap:24px; align-items:stretch; }
-    .about-note { color:var(--muted); }
-    .tags { display:flex; flex-wrap:wrap; gap:9px; margin-top:18px; }
-    .tag { padding:6px 12px; border:1px solid var(--line); border-radius:999px; color:#d5def0; font-size:.86rem; }
-    .project { display:flex; flex-direction:column; min-height:190px; }
-    .project .text-link { margin-top:auto; padding-top:18px; color:var(--accent); font-weight:700; }
-    .contact { text-align:center; padding:58px 24px; border:1px solid var(--line); border-radius:24px; background:linear-gradient(135deg,rgba(139,213,255,.10),rgba(183,164,255,.10)); }
-    .contact p { color:var(--muted); }
-    footer { padding:28px 0 38px; color:#8492a8; font-size:.88rem; text-align:center; }
-    @media (max-width:760px) {
-      nav { gap:13px; font-size:.82rem; }
-      .grid { grid-template-columns:1fr; }
-      .about { grid-template-columns:1fr; }
-      .hero { min-height:500px; padding:60px 0; }
+    .wrap { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 22px 0;
     }
-    @media (max-width:420px) {
-      .wrap { width:min(100% - 28px,1080px); }
-      header { align-items:flex-start; gap:14px; flex-direction:column; }
-      nav { flex-wrap:wrap; }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-weight: 900;
+      letter-spacing: .04em;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 50% 50% 45% 55%;
+      background: var(--yellow);
+      transform: rotate(-8deg);
+      box-shadow: 0 5px 0 #f3bb35;
+    }
+
+    nav { display: flex; gap: 20px; color: var(--muted); font-weight: 700; }
+    nav a:hover { color: var(--orange); }
+
+    .hero {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 36px;
+      align-items: center;
+      padding: 65px 0 82px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 13px;
+      border-radius: 999px;
+      color: #80621b;
+      background: #fff0ae;
+      font-size: .82rem;
+      font-weight: 900;
+      letter-spacing: .08em;
+    }
+
+    h1 {
+      max-width: 700px;
+      margin: 18px 0 14px;
+      font-size: clamp(2.8rem, 7vw, 5.8rem);
+      line-height: 1.08;
+      letter-spacing: -.06em;
+    }
+
+    .rainbow {
+      background: linear-gradient(100deg, #ff7b78, #f3a229 38%, #65bfcf 72%, #9a7be4);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .lead { max-width: 620px; color: var(--muted); font-size: 1.16rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 18px;
+      border: 2px solid var(--ink);
+      border-radius: 999px;
+      background: var(--paper);
+      font-weight: 900;
+      box-shadow: 0 4px 0 var(--ink);
+      transition: transform .18s, box-shadow .18s;
+    }
+
+    .btn:hover { transform: translateY(3px); box-shadow: 0 1px 0 var(--ink); }
+    .btn.primary { border-color: #ef934e; background: var(--orange); color: #fff; box-shadow: 0 4px 0 #d9743c; }
+
+    .sun-card {
+      position: relative;
+      min-height: 340px;
+      display: grid;
+      place-items: center;
+      border: 3px solid var(--ink);
+      border-radius: 46% 54% 52% 48%;
+      background: linear-gradient(145deg, #fff2a9, #ffd978);
+      box-shadow: var(--shadow);
+      transform: rotate(3deg);
+    }
+
+    .sun-card::before, .sun-card::after {
+      content: "";
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--ink);
+    }
+
+    .sun-card::before { top: 29%; left: 31%; box-shadow: 105px 10px 0 var(--ink); }
+    .sun-card::after { width: 72px; height: 34px; top: 48%; left: 35%; border: 4px solid var(--ink); border-top: 0; background: transparent; border-radius: 0 0 60px 60px; }
+
+    .sun-emoji { font-size: 7rem; filter: drop-shadow(0 8px 0 rgba(207,145,38,.22)); }
+
+    section { padding: 54px 0; }
+    .section-head { margin-bottom: 22px; }
+    .section-head h2 { margin: 0; font-size: clamp(1.75rem, 4vw, 2.45rem); letter-spacing: -.04em; }
+    .section-head p { margin: 5px 0 0; color: var(--muted); }
+
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card {
+      padding: 23px;
+      border: 2px solid var(--line);
+      border-radius: 24px;
+      background: rgba(255,253,248,.88);
+      box-shadow: var(--shadow);
+    }
+
+    .card:nth-child(2) { transform: translateY(10px) rotate(1deg); }
+    .card:nth-child(3) { transform: rotate(-1deg); }
+    .icon {
+      display: grid;
+      place-items: center;
+      width: 54px;
+      height: 54px;
+      margin-bottom: 13px;
+      border-radius: 18px;
+      background: var(--blue);
+      font-size: 1.65rem;
+    }
+
+    .card:nth-child(2) .icon { background: var(--pink); }
+    .card:nth-child(3) .icon { background: var(--green); }
+    .card h3 { margin: 0 0 5px; font-size: 1.15rem; }
+    .card p { margin: 0; color: var(--muted); }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .note {
+      padding: 27px;
+      border-radius: 25px;
+      border: 2px dashed #e6b849;
+      background: #fff3bd;
+    }
+
+    .note.blue { border-color: #77bdc9; background: #dff7fb; }
+    .note h3 { margin: 0 0 7px; }
+    .note p { margin: 0; color: var(--muted); }
+
+    .timeline { display: grid; gap: 14px; }
+    .moment {
+      display: grid;
+      grid-template-columns: 70px 1fr;
+      gap: 16px;
+      align-items: center;
+      padding: 16px 19px;
+      border-radius: 20px;
+      background: var(--paper);
+      border: 2px solid var(--line);
+    }
+
+    .moment-date {
+      display: grid;
+      place-items: center;
+      min-height: 50px;
+      border-radius: 15px;
+      background: var(--purple);
+      color: #fff;
+      font-weight: 900;
+      text-align: center;
+      line-height: 1.2;
+    }
+
+    .moment h3 { margin: 0; font-size: 1rem; }
+    .moment p { margin: 2px 0 0; color: var(--muted); }
+
+    .contact {
+      padding: 52px 25px;
+      border: 3px solid var(--ink);
+      border-radius: 35px;
+      background: linear-gradient(135deg, #ffe58a, #ffd2e0 55%, #c8eff4);
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .contact h2 { margin: 7px 0; font-size: clamp(1.9rem, 5vw, 3rem); }
+    .contact p { color: var(--muted); }
+
+    footer { padding: 26px 0 38px; color: var(--muted); text-align: center; font-size: .9rem; }
+
+    @media (max-width: 760px) {
+      nav { gap: 11px; font-size: .85rem; }
+      .hero, .about { grid-template-columns: 1fr; }
+      .hero { padding: 45px 0 60px; }
+      .sun-card { min-height: 240px; max-width: 460px; width: 100%; margin: 0 auto; }
+      .grid { grid-template-columns: 1fr; }
+      .card:nth-child(2), .card:nth-child(3) { transform: none; }
+    }
+
+    @media (max-width: 430px) {
+      .wrap { width: min(100% - 24px, 1120px); }
+      header { align-items: flex-start; gap: 13px; flex-direction: column; }
+      nav { flex-wrap: wrap; }
+      h1 { font-size: 3.1rem; }
+      .moment { grid-template-columns: 58px 1fr; gap: 11px; }
     }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
-      <a class="brand" href="#home">MY SPACE<span class="gradient">.</span></a>
+      <a class="brand" href="#home"><span class="brand-mark">★</span> 小小探险家</a>
       <nav aria-label="主导航">
-        <a href="#about">关于我</a>
-        <a href="#skills">技能</a>
-        <a href="#projects">项目</a>
-        <a href="#contact">联系</a>
+        <a href="#about">认识我</a>
+        <a href="#likes">我喜欢</a>
+        <a href="#moments">成长记</a>
+        <a href="#contact">给我留言</a>
       </nav>
     </header>
 
     <main>
       <section class="hero" id="home">
-        <div class="eyebrow">PERSONAL WEBSITE · 个人主页</div>
-        <h1>你好，欢迎来到<br><span class="gradient">我的数字空间。</span></h1>
-        <p class="lead">这里记录我的想法、正在学习的技能，以及值得分享的项目。很高兴认识你！</p>
-        <div class="actions">
-          <a class="btn primary" href="#projects">探索我的项目 ↗</a>
-          <a class="btn" href="#about">了解更多</a>
+        <div>
+          <span class="eyebrow">MY LITTLE UNIVERSE · 我的成长小宇宙</span>
+          <h1>你好呀！<br>我是<span class="rainbow">小小探险家</span>。</h1>
+          <p class="lead">我马上就要 3 岁啦！每天都有新的发现：会跑、会笑、会问好多好多“为什么”，也正在把生活变成一场有趣的冒险。</p>
+          <div class="actions">
+            <a class="btn primary" href="#moments">看看我的成长记 ✨</a>
+            <a class="btn" href="#likes">发现我的喜欢</a>
+          </div>
+        </div>
+        <div class="sun-card" aria-label="可爱的太阳插画">
+          <div class="sun-emoji">🌞</div>
         </div>
       </section>
 
       <section id="about">
         <div class="section-head">
-          <h2>关于我</h2>
-          <p>用几句话介绍自己。</p>
+          <h2>认识一下我</h2>
+          <p>这是一个记录童年小瞬间的地方。</p>
         </div>
         <div class="about">
-          <div class="card">
-            <div class="icon">✦</div>
-            <h3>你好，我是 HuangQiaoND</h3>
-            <p class="about-note">欢迎来到我的个人网站！我正在不断学习、探索和创造。你可以在这里了解我的兴趣方向、学习经历和近期目标。请把这段文字替换成你自己的真实介绍。</p>
-          </div>
-          <div class="card">
-            <div class="icon">⌁</div>
-            <h3>我相信持续成长</h3>
-            <p class="about-note">从一个想法开始，通过实践把它变成作品。这个网站也会随着我的学习和经历持续更新。</p>
-          </div>
+          <article class="note">
+            <h3>我是一个好奇宝宝 🐣</h3>
+            <p>我喜欢观察身边的一切，也喜欢把新学会的事情讲给家人听。这里的名字、照片和故事，都可以换成真正属于我的内容。</p>
+          </article>
+          <article class="note blue">
+            <h3>我的生日愿望 🎂</h3>
+            <p>希望每天都有好吃的、好玩的，还有爸爸妈妈温暖的拥抱。等我长大一点，要去看看更大的世界！</p>
+          </article>
         </div>
       </section>
 
-      <section id="skills">
+      <section id="likes">
         <div class="section-head">
-          <h2>技能与兴趣</h2>
-          <p>这里可以展示你正在学习或擅长的领域。</p>
+          <h2>我的小小星球</h2>
+          <p>这些东西，总能让我开心地转圈圈。</p>
         </div>
         <div class="grid">
-          <article class="card"><div class="icon">⌘</div><h3>技术学习</h3><p>记录编程、工具使用和技术探索的进展。</p></article>
-          <article class="card"><div class="icon">✎</div><h3>创意与表达</h3><p>分享写作、设计或其他让你保持好奇的事情。</p></article>
-          <article class="card"><div class="icon">↗</div><h3>持续实践</h3><p>把学到的知识应用到真实的小项目中。</p></article>
+          <article class="card"><div class="icon">🚗</div><h3>喜欢的玩具</h3><p>小汽车、积木、毛绒玩具……每天都要安排一场新游戏。</p></article>
+          <article class="card"><div class="icon">🍉</div><h3>喜欢的食物</h3><p>这里可以写上我最喜欢吃的水果、零食或家常菜。</p></article>
+          <article class="card"><div class="icon">🎵</div><h3>喜欢的事情</h3><p>听故事、唱歌、跳舞、看动画，快乐就是这么简单。</p></article>
         </div>
       </section>
 
-      <section id="projects">
+      <section id="moments">
         <div class="section-head">
-          <h2>精选项目</h2>
-          <p>放上你的作品，让别人看到你正在做什么。</p>
+          <h2>成长记</h2>
+          <p>把平凡的日子，收藏成闪闪发光的回忆。</p>
         </div>
-        <div class="grid">
-          <article class="card project"><div class="icon">01</div><h3>我的第一个项目</h3><p>在这里写下项目简介、你解决的问题，以及使用的技术。</p><a class="text-link" href="https://github.com/HuangQiaoND/my-first-project" target="_blank" rel="noopener noreferrer">查看 GitHub 仓库 ↗</a></article>
-          <article class="card project"><div class="icon">02</div><h3>下一个创意</h3><p>添加你正在开发或计划尝试的项目。</p><a class="text-link" href="#contact">敬请期待 ↗</a></article>
-          <article class="card project"><div class="icon">03</div><h3>更多作品</h3><p>可以继续复制这个卡片，展示更多作品和成果。</p><a class="text-link" href="https://github.com/HuangQiaoND" target="_blank" rel="noopener noreferrer">访问我的 GitHub ↗</a></article>
+        <div class="timeline">
+          <article class="moment">
+            <div class="moment-date">现在</div>
+            <div><h3>快要 3 岁啦！🎈</h3><p>正在长高高，也在学会更多有趣的新本领。</p></div>
+          </article>
+          <article class="moment">
+            <div class="moment-date">最近</div>
+            <div><h3>我学会了一件新事情</h3><p>把这里换成孩子最近学会的动作、语言或小成就。</p></div>
+          </article>
+          <article class="moment">
+            <div class="moment-date">记得</div>
+            <div><h3>一次特别开心的出游</h3><p>记录第一次旅行、第一次看海，或者某个难忘的家庭日。</p></div>
+          </article>
         </div>
       </section>
 
       <section id="contact">
         <div class="contact">
-          <div class="eyebrow">LET'S CONNECT</div>
-          <h2>保持联系</h2>
-          <p>如果你对我的项目感兴趣，欢迎通过 GitHub 与我交流。</p>
-          <a class="btn primary" href="https://github.com/HuangQiaoND" target="_blank" rel="noopener noreferrer">访问 GitHub ↗</a>
+          <div class="eyebrow">GROWING UP WITH LOVE</div>
+          <h2>谢谢你来看我的小世界 💛</h2>
+          <p>每一天都值得被记录，每一个小小的成长都值得庆祝。</p>
+          <a class="btn primary" href="mailto:hello@example.com">给我的家人留言 ↗</a>
         </div>
       </section>
     </main>
 
-    <footer>© <span id="year"></span> HuangQiaoND · 用好奇心创造，用行动持续成长。</footer>
+    <footer>© <span id="year"></span> 小小探险家 · 在爱里慢慢长大。</footer>
   </div>
+
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
