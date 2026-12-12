@@ -3,23 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#fff4d6">
-  <meta name="description" content="小小探险家的成长小宇宙">
-  <title>小小探险家的成长小宇宙</title>
+  <meta name="theme-color" content="#20c7d9">
+  <meta name="description" content="小小探险家的海底快乐星球">
+  <title>小小探险家的海底快乐星球</title>
   <style>
     :root {
-      --cream: #fff9ec;
-      --paper: #fffdf8;
-      --ink: #3b3150;
-      --muted: #776d83;
-      --yellow: #ffd85e;
-      --orange: #ff9a62;
-      --pink: #ff8eac;
-      --blue: #82d8e8;
-      --green: #9bdc9a;
-      --purple: #b7a3ed;
-      --line: rgba(59,49,80,.11);
-      --shadow: 0 16px 40px rgba(104, 76, 96, .12);
+      --cream: #b9f4f4;
+      --paper: #fffdf0;
+      --ink: #173c59;
+      --muted: #40677c;
+      --yellow: #ffe34f;
+      --orange: #f59b34;
+      --pink: #ff9fc5;
+      --blue: #75d8e7;
+      --green: #8edc83;
+      --purple: #a7a4ef;
+      --line: rgba(23,60,89,.16);
+      --shadow: 0 16px 40px rgba(17, 100, 133, .18);
     }
 
     * { box-sizing: border-box; }
@@ -29,9 +29,10 @@
       margin: 0;
       color: var(--ink);
       background:
-        radial-gradient(circle at 8% 8%, rgba(255,216,94,.42), transparent 16rem),
-        radial-gradient(circle at 93% 13%, rgba(130,216,232,.35), transparent 18rem),
-        var(--cream);
+        radial-gradient(circle at 12% 10%, rgba(255,255,255,.75) 0 7px, transparent 9px),
+        radial-gradient(circle at 83% 18%, rgba(255,255,255,.55) 0 11px, transparent 13px),
+        radial-gradient(circle at 65% 72%, rgba(255,255,255,.45) 0 6px, transparent 8px),
+        linear-gradient(180deg, #72dce8 0%, var(--cream) 48%, #8edfc8 100%);
       font-family: "Nunito", "PingFang SC", "Microsoft YaHei", sans-serif;
       line-height: 1.7;
     }
@@ -66,7 +67,7 @@
     }
 
     nav { display: flex; gap: 20px; color: var(--muted); font-weight: 700; }
-    nav a:hover { color: var(--orange); }
+    nav a:hover { color: #e87924; }
 
     .hero {
       position: relative;
@@ -81,8 +82,8 @@
       display: inline-block;
       padding: 6px 13px;
       border-radius: 999px;
-      color: #80621b;
-      background: #fff0ae;
+      color: #174e67;
+      background: #fff06b;
       font-size: .82rem;
       font-weight: 900;
       letter-spacing: .08em;
@@ -97,7 +98,7 @@
     }
 
     .rainbow {
-      background: linear-gradient(100deg, #ff7b78, #f3a229 38%, #65bfcf 72%, #9a7be4);
+      background: linear-gradient(100deg, #f47e28, #ffe34f 36%, #1bafc1 70%, #7759c7);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
@@ -120,7 +121,7 @@
     }
 
     .btn:hover { transform: translateY(3px); box-shadow: 0 1px 0 var(--ink); }
-    .btn.primary { border-color: #ef934e; background: var(--orange); color: #fff; box-shadow: 0 4px 0 #d9743c; }
+    .btn.primary { border-color: #d9771d; background: var(--yellow); color: #173c59; box-shadow: 0 4px 0 #d5ab1f; }
 
     .sun-card {
       position: relative;
@@ -128,8 +129,8 @@
       display: grid;
       place-items: center;
       border: 3px solid var(--ink);
-      border-radius: 46% 54% 52% 48%;
-      background: linear-gradient(145deg, #fff2a9, #ffd978);
+      border-radius: 28px 28px 42% 42%;
+      background: linear-gradient(145deg, #fff06b, #f6c62f);
       box-shadow: var(--shadow);
       transform: rotate(3deg);
     }
@@ -143,8 +144,8 @@
       background: var(--ink);
     }
 
-    .sun-card::before { top: 29%; left: 31%; box-shadow: 105px 10px 0 var(--ink); }
-    .sun-card::after { width: 72px; height: 34px; top: 48%; left: 35%; border: 4px solid var(--ink); border-top: 0; background: transparent; border-radius: 0 0 60px 60px; }
+    .sun-card::before { top: 31%; left: 31%; box-shadow: 105px 10px 0 var(--ink); }
+    .sun-card::after { width: 72px; height: 34px; top: 50%; left: 35%; border: 4px solid var(--ink); border-top: 0; background: transparent; border-radius: 0 0 60px 60px; }
 
     .sun-emoji { font-size: 7rem; filter: drop-shadow(0 8px 0 rgba(207,145,38,.22)); }
 
@@ -158,7 +159,7 @@
       padding: 23px;
       border: 2px solid var(--line);
       border-radius: 24px;
-      background: rgba(255,253,248,.88);
+      background: rgba(255,253,240,.92);
       box-shadow: var(--shadow);
     }
 
@@ -190,10 +191,10 @@
       padding: 27px;
       border-radius: 25px;
       border: 2px dashed #e6b849;
-      background: #fff3bd;
+      background: #fff06b;
     }
 
-    .note.blue { border-color: #77bdc9; background: #dff7fb; }
+    .note.blue { border-color: #299fb3; background: #b7f2f2; }
     .note h3 { margin: 0 0 7px; }
     .note p { margin: 0; color: var(--muted); }
 
@@ -228,7 +229,7 @@
       padding: 52px 25px;
       border: 3px solid var(--ink);
       border-radius: 35px;
-      background: linear-gradient(135deg, #ffe58a, #ffd2e0 55%, #c8eff4);
+      background: linear-gradient(135deg, #fff06b, #8ee8ea 55%, #ffb1cf);
       text-align: center;
       box-shadow: var(--shadow);
     }
@@ -259,11 +260,11 @@
 <body>
   <div class="wrap">
     <header>
-      <a class="brand" href="#home"><span class="brand-mark">★</span> 小小探险家</a>
+      <a class="brand" href="#home"><span class="brand-mark">🍍</span> 小小探险家</a>
       <nav aria-label="主导航">
         <a href="#about">认识我</a>
         <a href="#likes">我喜欢</a>
-        <a href="#moments">成长记</a>
+        <a href="#moments">我的海底日记</a>
         <a href="#contact">给我留言</a>
       </nav>
     </header>
@@ -271,52 +272,52 @@
     <main>
       <section class="hero" id="home">
         <div>
-          <span class="eyebrow">MY LITTLE UNIVERSE · 我的成长小宇宙</span>
-          <h1>你好呀！<br>我是<span class="rainbow">小小探险家</span>。</h1>
-          <p class="lead">我马上就要 3 岁啦！每天都有新的发现：会跑、会笑、会问好多好多“为什么”，也正在把生活变成一场有趣的冒险。</p>
+          <span class="eyebrow">WELCOME TO THE UNDERSEA WORLD · 海底快乐星球</span>
+          <h1>你好呀！<br>我是<span class="rainbow">海底小明星</span>。</h1>
+          <p class="lead">我马上就要 3 岁啦！我最喜欢海底世界里的黄色小伙伴、菠萝小屋和快乐的泡泡。每天都要开开心心，像海浪一样蹦蹦跳跳！</p>
           <div class="actions">
-            <a class="btn primary" href="#moments">看看我的成长记 ✨</a>
-            <a class="btn" href="#likes">发现我的喜欢</a>
+            <a class="btn primary" href="#moments">看看我的海底日记 🫧</a>
+            <a class="btn" href="#likes">一起冒泡泡</a>
           </div>
         </div>
-        <div class="sun-card" aria-label="可爱的太阳插画">
-          <div class="sun-emoji">🌞</div>
+        <div class="sun-card" aria-label="可爱的海底小明星插画">
+          <div class="sun-emoji">🧽</div>
         </div>
       </section>
 
       <section id="about">
         <div class="section-head">
-          <h2>认识一下我</h2>
-          <p>这是一个记录童年小瞬间的地方。</p>
+          <h2>认识这位小海星</h2>
+          <p>这是一个记录童年小瞬间和快乐泡泡的地方。</p>
         </div>
         <div class="about">
           <article class="note">
-            <h3>我是一个好奇宝宝 🐣</h3>
-            <p>我喜欢观察身边的一切，也喜欢把新学会的事情讲给家人听。这里的名字、照片和故事，都可以换成真正属于我的内容。</p>
+            <h3>我是一个快乐小海绵 🧽</h3>
+            <p>我喜欢明亮的颜色、好玩的故事和海底冒险。这里的名字、照片和故事，都可以换成真正属于我的内容。</p>
           </article>
           <article class="note blue">
             <h3>我的生日愿望 🎂</h3>
-            <p>希望每天都有好吃的、好玩的，还有爸爸妈妈温暖的拥抱。等我长大一点，要去看看更大的世界！</p>
+            <p>希望每天都有好吃的、好玩的，还有爸爸妈妈温暖的拥抱。等我长大一点，要去看看更大的海洋！</p>
           </article>
         </div>
       </section>
 
       <section id="likes">
         <div class="section-head">
-          <h2>我的小小星球</h2>
-          <p>这些东西，总能让我开心地转圈圈。</p>
+          <h2>我的海底快乐清单</h2>
+          <p>这些海底元素，总能让我开心地冒泡泡。</p>
         </div>
         <div class="grid">
-          <article class="card"><div class="icon">🚗</div><h3>喜欢的玩具</h3><p>小汽车、积木、毛绒玩具……每天都要安排一场新游戏。</p></article>
-          <article class="card"><div class="icon">🍉</div><h3>喜欢的食物</h3><p>这里可以写上我最喜欢吃的水果、零食或家常菜。</p></article>
-          <article class="card"><div class="icon">🎵</div><h3>喜欢的事情</h3><p>听故事、唱歌、跳舞、看动画，快乐就是这么简单。</p></article>
+          <article class="card"><div class="icon">🍍</div><h3>最爱的海底小屋</h3><p>黄色小海绵、菠萝小屋和各种可爱的海底伙伴，都是我的快乐来源。</p></article>
+          <article class="card"><div class="icon">🪼</div><h3>喜欢的海底朋友</h3><p>这里可以写上我最喜欢的动画角色、玩偶或海底朋友。</p></article>
+          <article class="card"><div class="icon">🎺</div><h3>海底音乐时间</h3><p>听故事、唱歌、跳舞、看动画，快乐就是这么简单。</p></article>
         </div>
       </section>
 
       <section id="moments">
         <div class="section-head">
-          <h2>成长记</h2>
-          <p>把平凡的日子，收藏成闪闪发光的回忆。</p>
+          <h2>我的海底日记</h2>
+          <p>把每一个快乐泡泡，收藏成闪闪发光的回忆。</p>
         </div>
         <div class="timeline">
           <article class="moment">
@@ -325,26 +326,26 @@
           </article>
           <article class="moment">
             <div class="moment-date">最近</div>
-            <div><h3>我学会了一件新事情</h3><p>把这里换成孩子最近学会的动作、语言或小成就。</p></div>
+            <div><h3>我发现了新的海底宝藏</h3><p>把这里换成孩子最近学会的新词语、新动作或小成就。</p></div>
           </article>
           <article class="moment">
             <div class="moment-date">记得</div>
-            <div><h3>一次特别开心的出游</h3><p>记录第一次旅行、第一次看海，或者某个难忘的家庭日。</p></div>
+            <div><h3>一次特别开心的海边旅行</h3><p>记录第一次旅行、第一次看海，或者某个难忘的家庭日。</p></div>
           </article>
         </div>
       </section>
 
       <section id="contact">
         <div class="contact">
-          <div class="eyebrow">GROWING UP WITH LOVE</div>
-          <h2>谢谢你来看我的小世界 💛</h2>
+          <div class="eyebrow">HAPPY UNDERSEA ADVENTURE</div>
+          <h2>谢谢你来看我的海底小世界 💛</h2>
           <p>每一天都值得被记录，每一个小小的成长都值得庆祝。</p>
           <a class="btn primary" href="mailto:hello@example.com">给我的家人留言 ↗</a>
         </div>
       </section>
     </main>
 
-    <footer>© <span id="year"></span> 小小探险家 · 在爱里慢慢长大。</footer>
+    <footer>© <span id="year"></span> 小小探险家 · 在爱里快乐冒泡。</footer>
   </div>
 
   <script>
